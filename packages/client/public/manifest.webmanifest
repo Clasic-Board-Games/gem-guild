@@ -1,0 +1,19 @@
+{
+  "name": "Gem Guild",
+  "short_name": "Gem Guild",
+  "description": "A gem-trading engine game for 2 to 4: collect gems, buy workshops that make more gems, and win over the patrons.",
+  "start_url": "./#lobby",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#2a0a16",
+  "theme_color": "#2a0a16",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "scope": "./"
+}
